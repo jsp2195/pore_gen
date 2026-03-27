@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poregen"
+version = "0.1.0"
+description = "Geometry-first autoregressive porous media generator"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+poregen = "poregen.cli:main"
+
+[tool.setuptools]
+packages = ["poregen"]
